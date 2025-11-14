@@ -33,39 +33,48 @@ header ul li a {
   text-decoration: none;
   font-family: "Roboto Condensed", Arial, Helvetica;
   letter-spacing: 1px;
+  transition: 200ms;
+  display: inline-block;
+}
+header ul li a :hover {
+  transform: translateY(-2px);
+  color: rgb(219, 219, 219);
 }
 
 #intro,
-#objectives,
-#know-more {
+#objectives {
   width: 100%;
   min-height: 100vh;
+  scroll-margin-top: 60px;
 }
 
 #intro {
   background-color: antiquewhite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .a {
   display: flex;
   flex-direction: row;
   justify-content: space-around;
-  align-items: flex-start;
+  align-items: center;
   gap: 2rem;
   padding: 2rem;
   width: 100%;
-  height: 750px;
 }
 
 .intro_text_box {
-  width: 30%;
-  height: 80%;
   text-align: center;
-
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
   font-family: "EB Garamond", Arial, Helvetica;
+  font-weight: 600;
+  font-size: 18px;
   background-color: #e59e9e;
   padding: 2rem 1rem;
   border-radius: 1rem;
@@ -80,8 +89,93 @@ header ul li a {
   font-size: x-large 100px;
 }
 
+.intro_text_box img {
+  margin-top: 1rem;
+  max-width: 200px;
+  height: 200px;
+}
+
 #intro img {
-  width: 80%;
-  height: 100%;
+  width: 65%;
   border-radius: 1rem;
+}
+
+#objectives {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+  font-family: "Roboto Condensed", Arial, Helvetica;
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 1),
+      rgba(255, 255, 255, 0.5)
+    ),
+    url("https://images.adsttc.com/media/images/5911/ec25/e58e/ceb9/2c00/01bc/large_jpg/8533762734_f6641866c3_o.jpg?1494346751");
+  background-size: cover;
+  background-position: center;
+}
+
+#objectives > div {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+#objectives h1 {
+  width: 100%;
+  color: black;
+  background-color: antiquewhite;
+  border-radius: 1rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.objective_text_box {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: antiquewhite;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  font-family: "EB Gamaround", "Arial", "Times New Roman";
+}
+.objective {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+.objective h2 {
+  text-align: left;
+}
+
+.objective p {
+  text-align: justify;
+}
+#know-more {
+  width: 100%;
+  height: 60px;
+  scroll-margin-top: 60%;
+  background-color: #971e2c;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+#know-more a {
+  color: white;
+  text-decoration: none;
+  font-family: "Roboto Condensed", "Arial", "Times New Roman";
+  transition: 200ms;
+  cursor: pointer;
+  padding: 6px;
+}
+
+#know-more a :hover {
+  transform: translate(-2px);
+  color: rgb(219, 219, 219);
 }
